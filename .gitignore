@@ -1,0 +1,58 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+develop-eggs/
+*.manifest
+*.spec
+
+# Virtual Environment
+
+venv/
+ENV/
+env/
+.venv/
+
+# SQLite Database
+
+*.db
+*.sqlite3
+
+# Logs
+
+*.log
+logs/
+*.out
+*.err
+
+# IDE / Editor
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing & Coverage
+
+.coverage
+.tox/
+.pytest_cache/
+htmlcov/
+
+# OS Specific
+
+.DS_Store
+Thumbs.db
+
+# FastAPI / Uvicorn
+
+*.pid
